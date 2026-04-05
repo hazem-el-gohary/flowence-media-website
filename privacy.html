@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Flowence Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    a { text-decoration: none; color: inherit; }
+
+    :root {
+      --accent: #c4ed0d;
+      --text: #1a1a1a;
+      --bg: #ede8e1;
+      --font-display: "Roboto", sans-serif;
+      --font-body: "Poppins", sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      position: fixed;
+      top: 24px;
+      right: 32px;
+      z-index: 1000;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.25);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.5);
+      border-radius: 999px;
+      padding: 5px 5px 5px 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .nav-link {
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 500;
+      padding: 8px 18px;
+      border-radius: 999px;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .nav-link:hover { background: rgba(255,255,255,0.3); }
+    .nav-cta {
+      background: var(--accent);
+      color: #1a1a1a;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 10px 28px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.9; transform: scale(0.98); }
+
+    /* ── HERO HEADER ── */
+    .page-header {
+      background: #1a1a1a;
+      padding: 160px 64px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 20%; right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(196,237,13,0.5), transparent);
+    }
+    .page-header::after {
+      content: 'PRIVACY';
+      position: absolute;
+      right: -20px; bottom: -40px;
+      font-family: var(--font-display);
+      font-size: 160px;
+      font-weight: 900;
+      color: #fff;
+      opacity: 0.03;
+      pointer-events: none;
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+    .header-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
+    .header-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .header-title {
+      font-family: var(--font-display);
+      font-size: clamp(40px, 6vw, 80px);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    .header-title span {
+      font-family: 'Kalam', serif;
+      font-style: italic;
+      color: var(--accent);
+    }
+    .header-meta {
+      font-size: 14px;
+      color: rgba(255,255,255,0.4);
+    }
+
+    /* ── CONTENT ── */
+    .content-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 64px 120px;
+    }
+
+    .section {
+      margin-bottom: 56px;
+    }
+    .section-number {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(20px, 2.5vw, 28px);
+      font-weight: 800;
+      color: #071013;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .section p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 12px;
+    }
+    .section ul {
+      list-style: none;
+      margin: 12px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .section ul li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #444;
+      padding-left: 20px;
+      position: relative;
+    }
+    .section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 10px;
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .section a {
+      color: #004acb;
+      text-decoration: underline;
+      transition: color 0.2s;
+    }
+    .section a:hover { color: var(--accent); }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      margin-bottom: 56px;
+      opacity: 0.4;
+    }
+
+    /* ── HIGHLIGHT BOX ── */
+    .highlight-box {
+      background: rgba(196,237,13,0.1);
+      border: 1px solid rgba(196,237,13,0.3);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin: 20px 0;
+    }
+    .highlight-box p {
+      color: #3a4a00;
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+
+    /* ── CONTACT BOX ── */
+    .contact-box {
+      background: #1a1a1a;
+      border-radius: 32px;
+      padding: 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 20%; right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(196,237,13,0.5), transparent);
+    }
+    .contact-box h3 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .contact-box p { color: rgba(255,255,255,0.5); font-size: 15px; margin-bottom: 24px; }
+    .contact-box a.btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #1a1a1a;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px 40px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .contact-box a.btn:hover { opacity: 0.88; transform: translateY(-2px); }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: #1a1717;
+      padding: 32px 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-copy { font-size: 12px; color: rgba(255,255,255,0.35); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a {
+      font-size: 12px;
+      color: rgba(255,255,255,0.35);
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-links a.active { color: rgba(255,255,255,0.7); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .navbar { top: 0; right: 0; left: 0; }
+      .nav-inner { border-radius: 0; padding: 12px 16px; }
+      .nav-link { display: none; }
+      .page-header { padding: 120px 24px 60px; }
+      .content-wrap { padding: 48px 24px 80px; }
+      .contact-box { padding: 32px 24px; border-radius: 24px; }
+      .footer { padding: 24px; flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-link">← Back to Home</a>
+      <a href="index.html#call" class="nav-cta">Get your call</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-eyebrow">Legal</div>
+      <h1 class="header-title">Privacy <span>Policy</span></h1>
+      <p class="header-meta">Last updated: April 1, 2026 &nbsp;·&nbsp; Flowence Media</p>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="content-wrap">
+
+    <div class="section">
+      <div class="section-number">01</div>
+      <h2>Introduction</h2>
+      <p>Flowence Media ("we", "us", or "our") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard information when you visit <a href="https://flowence-media.com">flowence-media.com</a> or engage our services.</p>
+      <div class="highlight-box">
+        <p>We do not sell your personal data to third parties. Ever. Your information is used solely to provide and improve our services.</p>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">02</div>
+      <h2>Information We Collect</h2>
+      <p>We collect information you provide directly to us, including:</p>
+      <ul>
+        <li>Name and contact details (email, phone number)</li>
+        <li>Business information (store name, website URL)</li>
+        <li>Booking and scheduling preferences</li>
+        <li>Communication records and correspondence</li>
+        <li>Payment information (processed securely by third-party providers)</li>
+      </ul>
+      <p>We also automatically collect certain information when you visit our website, including IP address, browser type, pages visited, and time spent on pages.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">03</div>
+      <h2>How We Use Your Information</h2>
+      <p>We use the information we collect to:</p>
+      <ul>
+        <li>Schedule and conduct strategy calls and onboarding</li>
+        <li>Deliver and improve our advertising and marketing services</li>
+        <li>Send service-related communications and updates</li>
+        <li>Process payments and manage billing</li>
+        <li>Respond to your questions and support requests</li>
+        <li>Analyze website performance and improve user experience</li>
+        <li>Comply with legal obligations</li>
+      </ul>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">04</div>
+      <h2>Cookies & Tracking</h2>
+      <p>Our website uses cookies and similar tracking technologies to enhance your browsing experience and analyze site traffic. These include:</p>
+      <ul>
+        <li>Essential cookies required for the site to function properly</li>
+        <li>Analytics cookies (e.g. Google Analytics) to understand how visitors use our site</li>
+        <li>Marketing pixels that may track conversions from our ad campaigns</li>
+      </ul>
+      <p>You can control cookie settings through your browser preferences. Disabling certain cookies may affect site functionality.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">05</div>
+      <h2>Third-Party Services</h2>
+      <p>We work with trusted third-party services to operate our business. These may include:</p>
+      <ul>
+        <li>Formspree — for processing contact and booking form submissions</li>
+        <li>Meta, Google, TikTok — advertising platforms used to run client campaigns</li>
+        <li>Stripe or similar — for secure payment processing</li>
+        <li>Google Analytics — for website analytics</li>
+      </ul>
+      <p>Each of these services has their own privacy policy. We encourage you to review them. We only share the minimum data necessary with these providers.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">06</div>
+      <h2>Data Retention</h2>
+      <p>We retain your personal information for as long as necessary to provide our services and comply with legal obligations. Specifically:</p>
+      <ul>
+        <li>Client records are kept for up to 5 years after the end of the engagement</li>
+        <li>Booking inquiry data is kept for 12 months</li>
+        <li>Website analytics data is retained for 26 months</li>
+      </ul>
+      <p>You may request deletion of your data at any time by contacting us at <a href="mailto:info@flowence-media.com">info@flowence-media.com</a>.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">07</div>
+      <h2>Data Security</h2>
+      <p>We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, loss, or misuse. This includes encrypted connections (HTTPS), access controls, and regular security reviews.</p>
+      <p>While we take data security seriously, no method of transmission over the internet is 100% secure. We cannot guarantee absolute security.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">08</div>
+      <h2>Your Rights</h2>
+      <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+      <ul>
+        <li>The right to access the personal information we hold about you</li>
+        <li>The right to correct inaccurate or incomplete data</li>
+        <li>The right to request deletion of your data</li>
+        <li>The right to opt out of marketing communications at any time</li>
+        <li>The right to data portability where applicable</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:info@flowence-media.com">info@flowence-media.com</a>.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">09</div>
+      <h2>Children's Privacy</h2>
+      <p>Our services are not directed at individuals under the age of 18. We do not knowingly collect personal information from minors. If you believe we have inadvertently collected information from a minor, please contact us immediately and we will promptly delete it.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">10</div>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for legal reasons. We will notify you of significant changes by posting a notice on our website or via email. The "Last updated" date at the top of this page indicates when the policy was last revised.</p>
+    </div>
+
+    <!-- Contact Box -->
+    <div class="contact-box">
+      <h3>Questions about your privacy?</h3>
+      <p>We take your privacy seriously. Contact us anytime and we'll respond promptly.</p>
+      <a href="mailto:info@flowence-media.com" class="btn">info@flowence-media.com</a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="footer-copy">© 2026 Flowence Media. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="privacy.html" class="active">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms & Conditions — Flowence Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    a { text-decoration: none; color: inherit; }
+
+    :root {
+      --accent: #c4ed0d;
+      --text: #1a1a1a;
+      --bg: #ede8e1;
+      --font-display: "Roboto", sans-serif;
+      --font-body: "Poppins", sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    .navbar {
+      position: fixed;
+      top: 24px;
+      right: 32px;
+      z-index: 1000;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.25);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.5);
+      border-radius: 999px;
+      padding: 5px 5px 5px 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    .nav-link {
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 500;
+      padding: 8px 18px;
+      border-radius: 999px;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+    .nav-link:hover { background: rgba(255,255,255,0.3); }
+    .nav-cta {
+      background: var(--accent);
+      color: #1a1a1a;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 10px 28px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.9; transform: scale(0.98); }
+
+    /* ── HERO HEADER ── */
+    .page-header {
+      background: #1a1a1a;
+      padding: 160px 64px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-header::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 20%; right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(196,237,13,0.5), transparent);
+    }
+    .page-header::after {
+      content: 'TERMS';
+      position: absolute;
+      right: -20px; bottom: -40px;
+      font-family: var(--font-display);
+      font-size: 200px;
+      font-weight: 900;
+      color: #fff;
+      opacity: 0.03;
+      pointer-events: none;
+      line-height: 1;
+      letter-spacing: -0.04em;
+    }
+    .header-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 1; }
+    .header-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .header-title {
+      font-family: var(--font-display);
+      font-size: clamp(40px, 6vw, 80px);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    .header-title span {
+      font-family: 'Kalam', serif;
+      font-style: italic;
+      color: var(--accent);
+    }
+    .header-meta {
+      font-size: 14px;
+      color: rgba(255,255,255,0.4);
+    }
+
+    /* ── CONTENT ── */
+    .content-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 64px 120px;
+    }
+
+    .section {
+      margin-bottom: 56px;
+    }
+    .section-number {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(20px, 2.5vw, 28px);
+      font-weight: 800;
+      color: #071013;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .section p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 12px;
+    }
+    .section ul {
+      list-style: none;
+      margin: 12px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .section ul li {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #444;
+      padding-left: 20px;
+      position: relative;
+    }
+    .section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 10px;
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .section a {
+      color: #004acb;
+      text-decoration: underline;
+      transition: color 0.2s;
+    }
+    .section a:hover { color: var(--accent); }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      margin-bottom: 56px;
+      opacity: 0.4;
+    }
+
+    /* ── CONTACT BOX ── */
+    .contact-box {
+      background: #1a1a1a;
+      border-radius: 32px;
+      padding: 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 20%; right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(196,237,13,0.5), transparent);
+    }
+    .contact-box h3 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .contact-box p { color: rgba(255,255,255,0.5); font-size: 15px; margin-bottom: 24px; }
+    .contact-box a.btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #1a1a1a;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px 40px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .contact-box a.btn:hover { opacity: 0.88; transform: translateY(-2px); }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: #1a1717;
+      padding: 32px 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-copy { font-size: 12px; color: rgba(255,255,255,0.35); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a {
+      font-size: 12px;
+      color: rgba(255,255,255,0.35);
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-links a.active { color: rgba(255,255,255,0.7); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      .navbar { top: 0; right: 0; left: 0; }
+      .nav-inner { border-radius: 0; padding: 12px 16px; }
+      .nav-link { display: none; }
+      .page-header { padding: 120px 24px 60px; }
+      .content-wrap { padding: 48px 24px 80px; }
+      .contact-box { padding: 32px 24px; border-radius: 24px; }
+      .footer { padding: 24px; flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-link">← Back to Home</a>
+      <a href="index.html#call" class="nav-cta">Get your call</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-eyebrow">Legal</div>
+      <h1 class="header-title">Terms &amp; <span>Conditions</span></h1>
+      <p class="header-meta">Last updated: April 1, 2026 &nbsp;·&nbsp; Flowence Media</p>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <main class="content-wrap">
+
+    <div class="section">
+      <div class="section-number">01</div>
+      <h2>Agreement to Terms</h2>
+      <p>By accessing or using the services provided by Flowence Media ("Company", "we", "us", or "our"), you agree to be bound by these Terms and Conditions. If you do not agree to these terms, please do not use our services.</p>
+      <p>These Terms apply to all visitors, clients, and others who access or use our services at <a href="https://flowence-media.com">flowence-media.com</a>.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">02</div>
+      <h2>Services</h2>
+      <p>Flowence Media provides digital marketing and advertising services including but not limited to:</p>
+      <ul>
+        <li>Paid advertising strategy and management (Meta, TikTok, Google Ads)</li>
+        <li>AI-generated UGC (User Generated Content) ad creation</li>
+        <li>E-commerce growth consulting for influencer brands</li>
+        <li>Campaign performance reporting and optimization</li>
+      </ul>
+      <p>We reserve the right to modify, suspend, or discontinue any part of our services at any time without prior notice.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">03</div>
+      <h2>Client Responsibilities</h2>
+      <p>As a client, you agree to:</p>
+      <ul>
+        <li>Provide accurate and complete information when engaging our services</li>
+        <li>Grant us necessary access to advertising accounts, platforms, and materials</li>
+        <li>Ensure all content you provide is legally owned or licensed by you</li>
+        <li>Make timely payments as agreed upon in your service agreement</li>
+        <li>Communicate honestly about your business, products, and goals</li>
+      </ul>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">04</div>
+      <h2>Payment Terms</h2>
+      <p>Payment terms are outlined in your individual service agreement or proposal. By engaging our services you agree to:</p>
+      <ul>
+        <li>Pay all fees as specified in your service agreement</li>
+        <li>Provide valid payment information and authorize charges</li>
+        <li>Understand that ad spend budgets are separate from service fees and billed directly by the ad platforms</li>
+        <li>Accept that refunds are evaluated on a case-by-case basis</li>
+      </ul>
+      <p>Late payments may result in suspension of services. Flowence Media reserves the right to charge interest on overdue balances.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">05</div>
+      <h2>Results Disclaimer</h2>
+      <p>While we work diligently to deliver strong advertising results, Flowence Media does not guarantee specific outcomes, revenue figures, or return on ad spend (ROAS). Digital advertising performance is influenced by many factors outside our direct control including market conditions, platform algorithm changes, and product-market fit.</p>
+      <p>Any case studies, examples, or results shared on our website represent past performance and are not guarantees of future results.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">06</div>
+      <h2>Intellectual Property</h2>
+      <p>All creative work, strategies, reports, and materials produced by Flowence Media remain our intellectual property until full payment is received. Upon full payment, ownership of deliverables transfers to the client as agreed in writing.</p>
+      <p>You may not reproduce, distribute, or use our proprietary methods, frameworks, or processes without written consent.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">07</div>
+      <h2>Confidentiality</h2>
+      <p>Both parties agree to keep confidential any proprietary business information shared during the course of the engagement. This includes business strategies, financial data, client lists, and any information marked as confidential.</p>
+      <p>This confidentiality obligation survives the termination of our working relationship.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">08</div>
+      <h2>Limitation of Liability</h2>
+      <p>To the fullest extent permitted by law, Flowence Media shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits or revenue, arising out of or related to your use of our services.</p>
+      <p>Our total liability to you for any claims arising under these terms shall not exceed the total fees paid by you to us in the three months preceding the claim.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">09</div>
+      <h2>Termination</h2>
+      <p>Either party may terminate the service agreement with written notice as specified in the individual contract. Upon termination:</p>
+      <ul>
+        <li>All outstanding invoices become immediately due</li>
+        <li>We will provide a final performance report and handover</li>
+        <li>Access credentials and assets will be returned to the client</li>
+        <li>Any work in progress will be delivered in its current state</li>
+      </ul>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">10</div>
+      <h2>Governing Law</h2>
+      <p>These Terms and Conditions are governed by and construed in accordance with the laws of the United States. Any disputes arising under these terms shall be resolved through binding arbitration or in the appropriate courts of the United States.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="section">
+      <div class="section-number">11</div>
+      <h2>Changes to Terms</h2>
+      <p>We reserve the right to update these Terms at any time. We will notify active clients of significant changes via email. Continued use of our services after changes constitutes acceptance of the new terms.</p>
+    </div>
+
+    <!-- Contact Box -->
+    <div class="contact-box">
+      <h3>Questions about these terms?</h3>
+      <p>We're happy to clarify anything. Reach out to our team directly.</p>
+      <a href="mailto:info@flowence-media.com" class="btn">info@flowence-media.com</a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="footer-copy">© 2026 Flowence Media. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="terms.html" class="active">Terms & Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+</body>
+</html>
