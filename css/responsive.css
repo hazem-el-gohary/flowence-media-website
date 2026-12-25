@@ -1,0 +1,42 @@
+/* ==========================================================
+   TABLET AND MOBILE
+========================================================== */
+
+@media (max-width: 960px) {
+  .booking-grid { grid-template-columns: 1fr; }
+
+  .clause { grid-template-columns: 1fr; row-gap: 14px; }
+  .clause h2 { grid-row: auto; }
+  .clause > :not(h2) { grid-column: 1; }
+  .clause p + p, .clause ul + p, .clause p + ul, .clause .highlight-box { margin-top: 0; }
+}
+
+@media (min-width: 601px) and (max-width: 960px) {
+  .hero { height: min(84svh, 440px); }
+}
+
+@media (max-width: 600px) {
+  :root { --bar: 62px; --gap: 56px; }
+  .header-link { font-size: 17px; }
+  .header-mark img { width: 103px; height: 20px; }
+  .ribbon-wide { visibility: hidden; }
+  .ribbon-tall { visibility: visible; }
+  .media { --edge: 62px; }
+  .media-screen { aspect-ratio: 1856 / 1000; margin-block: 26px;
+    --letters: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1856 1000'%3E%3Cpath fill-rule='evenodd' d='M0 0L168 0L240 500L312 0L480 0L480 1000L350 1000L350 360L276 1000L204 1000L130 360L130 1000L0 1000ZM512 0L812 0L812 140L652 140L652 430L792 430L792 570L652 570L652 860L812 860L812 1000L512 1000ZM846 0H1046A180 180 0 0 1 1226 180V820A180 180 0 0 1 1046 1000H846ZM986 140H1030A56 56 0 0 1 1086 196V804A56 56 0 0 1 1030 860H986ZM1258 0L1398 0L1398 1000L1258 1000ZM1416 1000L1551 0L1721 0L1856 1000L1714 1000L1687 800L1585 800L1558 1000ZM1603.9 660L1668.1 660L1636 422Z'/%3E%3C/svg%3E"); }
+  .service-list li { grid-template-columns: 1fr; }
+  .cal-slots { grid-template-columns: 1fr 1fr; }
+  .footer-base { flex-direction: column; align-items: flex-start; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-col:last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 400px) {
+  .header-link { font-size: 16px; }
+  .header-mark img { width: 88px; height: 17px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

@@ -4,585 +4,168 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- ===== SEO: Title & Description ===== -->
+  <!-- ===== SEO ===== -->
   <title>Flowence Media — Scale Influencer E-Com Brands to 6-Figures</title>
-  <meta name="description" content="Flowence Media helps influencer e-commerce brands scale to 6-figures monthly using AI-powered UGC ads, paid media strategy, and performance-driven campaigns.">
-  <meta name="keywords" content="influencer marketing, ecommerce growth, UGC ads, paid media, Facebook ads, TikTok ads, Shopify marketing, Flowence Media">
+  <meta name="description" content="Flowence Media scales influencer e-commerce brands with cinema and TV level ads, full social media management, content strategy and brand reach campaigns.">
   <meta name="author" content="Flowence Media">
+  <meta name="theme-color" content="#e6e7e8">
   <link rel="canonical" href="https://flowence-media.com/">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-  <!-- ===== Open Graph (social sharing) ===== -->
+  <!-- ===== Social sharing ===== -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Flowence Media — Scale Influencer E-Com Brands to 6-Figures">
-  <meta property="og:description" content="We scale influencer e-commerce brands to 6-figures monthly using AI UGC ads and performance advertising.">
-  <meta property="og:url" content="https://flowence-media.com/">
-  <meta property="og:image" content="https://flowence-media.com/images/logo 2.png">
   <meta property="og:site_name" content="Flowence Media">
-
-  <!-- ===== Twitter Card ===== -->
+  <meta property="og:title" content="Flowence Media — Scale Influencer E-Com Brands to 6-Figures">
+  <meta property="og:description" content="Flowence Media scales influencer e-commerce brands with cinema and TV level ads, full social media management, content strategy and brand reach campaigns.">
+  <meta property="og:url" content="https://flowence-media.com/">
+  <meta property="og:image" content="https://flowence-media.com/images/og-cover.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Flowence Media — Scale Influencer E-Com Brands to 6-Figures">
-  <meta name="twitter:description" content="We scale influencer e-commerce brands to 6-figures monthly using AI UGC ads and performance advertising.">
-  <meta name="twitter:image" content="https://flowence-media.com/images/logo 2.png">
 
-  <!-- ===== Schema.org Organization ===== -->
+  <!-- ===== Schema.org ===== -->
   <script type="application/ld+json">
-  {
+  [{
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Flowence Media",
     "url": "https://flowence-media.com",
-    "logo": "https://flowence-media.com/images/logo 2.png",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "email": "info@flowence-media.com",
-      "contactType": "customer support"
-    },
-    "sameAs": [
-      "https://facebook.com",
-      "https://instagram.com",
-      "https://linkedin.com"
-    ]
-  }
-  </script>
-
-  <!-- ===== Schema.org WebSite (enables sitelinks search) ===== -->
-  <script type="application/ld+json">
-  {
+    "logo": "https://flowence-media.com/images/logo-square.png",
+    "sameAs": ["https://www.facebook.com/profile.php?id=61577262717385", "https://www.instagram.com/flowencemedia/", "https://vimeo.com/user267292593"],
+    "contactPoint": { "@type": "ContactPoint", "email": "info@flowence-media.com", "contactType": "customer support" }
+  }, {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Flowence Media",
     "url": "https://flowence-media.com"
-  }
+  }]
   </script>
 
   <!-- ===== Fonts ===== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- ===== Styles ===== -->
+  <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
-<body>
+<body class="home" id="top">
 
-  <!-- ===== LOGO TOP LEFT (hides on scroll) ===== -->
-  <div class="site-logo" id="siteLogo">
-    <img src="images/logo 2.png" alt="Logo">
-  </div>
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <a class="header-mark" id="markSlot" href="#top" aria-label="Flowence Media, home"><img src="images/logo-word.svg" alt="" width="150" height="29"></a>
+    <a class="header-link header-cta" href="#call">Work with us</a>
+  </header>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner">
-      <!-- Small logo pill that appears inside navbar on scroll (always visible on mobile) -->
-      <div class="nav-logo-pill" id="navLogoPill">
-        <img src="images/logo 2.png" alt="Logo">
-      </div>
-      <div class="nav-links">
-        <a href="#numbers" class="nav-link">Numbers</a>
-        <a href="#steps" class="nav-link">Our Work</a>
-        <a href="#call" class="nav-link">Contact</a>
-      </div>
-      <a href="#call" class="nav-cta">Get your call</a>
-      <!-- Hamburger — mobile only -->
-      <button class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
+  <!-- The big Flowence: fills the first screen, then shrinks into the header as you scroll (js/navbar.js) -->
+  <svg class="dock-mark" id="dockMark" viewBox="6.5 21 992 192.7" aria-hidden="true"><path d="M179.0 21.1L179.2 21.1L179.2 21.3L179.2 210.9L179.1 211.0L144.1 211.0L143.9 210.9L143.9 27.7L144.5 27.4L146.5 27.2L149.9 26.4L151.9 26.2L155.3 25.4L157.3 25.2L160.7 24.4L162.7 24.2L162.9 24.0ZM6.6 27.7L6.9 27.6L127.7 27.6L128.0 27.7L127.9 66.6L44.2 66.7L44.2 100.9L99.9 101.0L100.0 101.1L100.0 127.1L100.0 138.5L99.9 138.7L44.3 138.7L44.2 138.9L44.2 210.9L44.1 211.0L6.9 211.0L6.6 210.9ZM254.5 69.9L257.3 69.8L262.7 69.9L267.3 70.4L271.1 71.1L275.1 72.1L279.7 73.7L284.9 76.1L290.3 79.3L296.3 83.9L301.1 88.5L303.1 90.7L305.7 93.9L308.8 98.3L310.8 101.5L312.2 104.1L314.8 109.5L316.4 113.5L317.6 117.1L317.6 117.7L318.0 118.5L318.2 119.9L319.0 122.3L319.0 123.1L319.8 126.3L320.4 130.3L321.0 136.7L321.0 146.7L320.6 151.7L320.0 156.1L319.4 159.1L317.9 165.3L316.5 169.7L315.1 173.3L312.9 178.1L310.1 183.1L305.9 189.3L301.5 194.5L296.9 199.0L294.1 201.3L291.3 203.4L285.9 206.8L281.9 208.8L281.5 208.8L279.1 210.0L274.9 211.4L270.9 212.4L268.7 212.8L266.1 213.2L262.5 213.5L255.9 213.6L250.3 213.1L245.7 212.3L243.3 211.7L237.7 209.9L235.3 208.9L230.1 206.3L226.9 204.3L223.3 201.7L220.1 199.1L216.9 196.1L214.1 193.1L211.3 189.7L208.4 185.7L206.4 182.5L204.4 178.9L202.0 173.9L200.2 169.3L200.2 168.7L199.0 165.5L197.8 160.9L197.8 160.1L197.0 156.9L196.4 152.7L196.0 148.3L195.8 140.1L196.3 132.3L197.1 126.5L197.9 122.5L199.1 117.9L200.7 113.1L202.1 109.5L203.3 106.9L204.7 104.1L205.9 102.1L205.9 101.9L208.1 98.3L210.3 95.1L214.5 89.9L216.3 88.0L219.9 84.5L223.3 81.7L226.7 79.2L230.3 77.0L234.1 75.0L237.9 73.4L240.1 72.8L241.3 72.2L245.9 71.0L249.3 70.4ZM700.3 69.9L706.5 69.8L710.3 70.2L714.1 70.9L716.7 71.6L721.3 73.3L724.9 75.1L727.5 76.7L730.7 79.1L733.9 82.0L736.6 84.9L738.8 87.7L741.2 91.3L744.0 96.5L744.0 96.9L745.6 100.3L746.0 101.9L746.6 103.1L746.6 103.7L747.6 106.5L748.6 111.1L749.2 114.9L749.8 121.9L749.8 210.9L749.7 211.0L714.7 211.0L714.4 210.9L714.4 130.3L714.2 126.1L713.8 123.7L713.2 121.3L712.2 118.5L711.2 116.5L708.7 112.9L707.1 111.2L705.3 109.7L704.1 108.9L701.9 107.8L700.1 107.1L697.9 106.6L694.9 106.2L691.5 106.2L689.7 106.4L688.3 106.6L684.7 107.6L681.1 109.4L679.1 110.7L676.9 112.5L674.7 114.8L672.8 117.3L672.8 210.9L672.7 211.0L637.5 211.0L637.4 72.5L637.7 72.4L672.7 72.4L672.8 72.5L672.8 81.5L672.9 81.7L676.1 79.0L679.5 76.6L683.3 74.4L685.9 73.2L689.7 71.8L693.5 70.8L696.9 70.2ZM822.7 69.9L829.5 69.8L833.7 70.2L837.1 70.7L841.5 71.7L843.9 72.4L847.1 73.5L850.5 74.9L854.9 77.1L856.5 78.1L856.7 78.1L861.5 81.3L865.3 84.3L867.5 86.3L870.8 89.7L873.2 92.5L875.4 95.5L853.9 122.4L851.3 119.1L849.4 116.9L847.6 115.1L844.7 112.5L841.9 110.5L838.7 108.8L836.5 107.9L834.1 107.2L831.3 106.7L827.7 106.4L824.5 106.6L822.1 107.0L819.5 107.8L816.5 109.2L814.3 110.6L812.1 112.4L810.1 114.3L808.1 116.7L806.7 118.7L805.1 121.5L803.9 124.1L802.8 127.1L801.5 132.1L801.0 135.1L800.7 138.9L800.6 143.1L800.8 146.7L801.6 151.9L802.6 155.7L803.2 156.9L803.4 157.9L804.8 161.1L806.0 163.3L808.5 166.9L810.6 169.3L812.3 170.9L815.5 173.3L818.9 175.1L821.1 175.9L824.7 176.7L828.7 177.0L832.9 176.6L834.9 176.2L837.9 175.2L840.5 174.0L842.5 172.8L846.3 169.9L850.5 165.7L852.7 162.9L853.5 162.1L864.1 175.3L874.3 188.1L873.9 188.9L871.7 191.7L866.9 196.9L864.5 199.1L861.9 201.2L856.5 205.0L853.1 206.9L849.3 208.8L847.5 209.4L846.5 210.0L840.9 211.8L836.5 212.8L833.9 213.2L829.7 213.6L825.3 213.6L822.5 213.5L817.9 213.0L814.1 212.3L810.3 211.3L807.3 210.3L803.9 208.9L799.5 206.7L794.5 203.5L789.7 199.7L787.1 197.3L783.2 193.1L780.8 190.1L777.8 185.9L775.6 182.3L773.2 177.7L771.4 173.7L769.0 166.9L767.0 158.7L766.0 152.1L765.6 147.1L765.5 141.5L765.6 136.5L766.0 131.9L766.6 127.3L767.5 122.5L768.7 117.7L770.1 113.3L771.5 109.7L773.1 106.1L775.7 101.3L775.7 101.1L776.3 100.3L777.9 97.5L780.9 93.3L783.1 90.6L785.5 87.9L788.9 84.6L792.3 81.7L795.1 79.6L799.1 77.0L801.7 75.6L806.5 73.4L808.7 72.8L809.3 72.4L815.5 70.8L819.1 70.2ZM560.5 70.1L563.3 70.0L567.3 70.2L570.5 70.6L574.3 71.3L579.3 72.7L582.5 73.9L583.1 74.3L585.9 75.6L589.3 77.5L591.1 78.7L594.3 81.1L597.3 83.7L601.6 88.1L604.4 91.5L606.2 93.9L609.4 98.9L611.4 102.5L613.4 106.7L613.8 108.1L615.2 111.1L616.8 115.9L616.8 116.5L617.2 117.3L618.2 121.1L618.6 123.7L619.0 124.7L619.8 129.5L620.6 137.1L620.8 144.3L620.8 156.1L620.7 156.2L538.9 156.2L538.7 156.3L538.8 156.9L539.6 158.9L541.4 162.5L543.0 165.1L545.3 168.1L547.1 170.1L549.1 171.9L552.5 174.3L555.1 175.7L556.3 176.1L557.5 176.7L560.7 177.6L564.7 178.2L569.5 178.2L573.9 177.6L576.9 176.8L579.5 175.8L581.5 174.8L585.3 172.4L587.5 170.5L590.1 167.8L606.9 185.7L613.4 192.7L610.1 195.9L604.9 200.3L602.5 202.1L596.5 206.0L593.9 207.4L588.9 209.6L585.5 210.8L584.9 210.8L581.9 211.8L581.1 211.8L579.1 212.4L573.9 213.2L569.1 213.6L562.7 213.6L557.1 213.1L552.5 212.3L548.5 211.3L543.9 209.7L541.1 208.5L536.5 206.1L533.9 204.5L529.9 201.7L526.5 198.9L523.3 195.9L520.5 192.9L517.4 189.1L515.7 186.7L512.6 181.9L510.7 178.3L508.4 173.5L507.2 170.5L505.6 165.7L504.4 161.1L504.4 160.3L503.6 157.1L502.8 151.3L502.5 146.9L502.4 138.3L502.8 132.3L503.5 127.1L504.3 122.9L505.4 118.3L506.8 113.9L508.3 109.9L511.3 103.5L514.3 98.3L517.3 93.9L519.5 91.1L522.5 87.8L525.5 84.8L528.7 82.1L531.9 79.7L535.7 77.2L538.3 75.8L542.1 74.0L545.3 72.8L549.3 71.6L553.1 70.8L557.7 70.2ZM937.9 70.1L940.7 70.0L944.5 70.2L948.3 70.6L952.3 71.4L955.5 72.3L958.9 73.5L963.7 75.7L967.7 78.1L970.5 80.1L973.7 82.7L975.8 84.7L979.1 88.1L981.9 91.5L983.8 94.1L987.0 99.1L991.2 107.5L992.8 111.5L994.2 115.7L995.8 121.7L997.2 129.1L998.0 136.1L998.3 143.7L998.3 156.1L998.1 156.2L916.3 156.2L916.1 156.3L917.0 158.7L919.0 162.7L921.2 166.1L922.9 168.2L925.9 171.3L929.3 173.9L932.1 175.4L934.5 176.5L938.1 177.6L941.3 178.1L944.1 178.2L946.9 178.2L951.5 177.6L952.3 177.2L953.7 177.0L956.5 176.0L960.1 174.2L963.1 172.1L965.1 170.4L967.5 167.8L967.7 167.9L984.2 185.5L989.3 190.9L990.8 192.7L987.1 196.3L982.7 200.0L979.3 202.6L974.3 205.8L970.1 208.0L965.3 210.0L960.1 211.6L955.5 212.6L954.5 212.6L953.1 213.0L946.5 213.6L940.1 213.6L934.5 213.1L929.9 212.3L925.7 211.2L921.9 209.9L918.1 208.3L914.3 206.3L911.7 204.7L908.5 202.5L905.9 200.5L903.1 198.1L900.2 195.3L898.2 193.1L895.0 189.3L892.9 186.3L890.2 182.1L888.2 178.5L886.2 174.3L884.6 170.3L883.0 165.5L881.8 160.7L881.2 156.9L881.0 156.7L880.4 152.5L880.0 147.9L879.8 140.9L880.3 132.3L880.8 128.1L881.8 122.7L882.9 118.3L884.2 114.1L886.9 107.3L889.5 102.1L891.5 98.7L893.9 95.1L897.3 90.7L900.0 87.7L903.1 84.7L905.9 82.3L909.1 79.9L913.1 77.3L916.5 75.4L920.5 73.6L922.7 73.0L923.3 72.6L928.5 71.2L931.7 70.6ZM326.4 72.5L326.5 72.4L359.5 72.4L359.7 72.5L376.7 153.7L377.1 152.5L396.5 75.9L397.5 72.4L426.5 72.4L426.7 72.5L447.3 153.8L447.5 153.7L447.6 153.3L464.1 72.7L464.3 72.4L496.9 72.4L497.1 72.5L486.8 117.7L465.5 210.9L465.3 211.0L431.9 211.0L431.6 210.9L411.7 131.2L411.4 131.5L410.6 134.7L391.8 210.9L391.7 211.0L357.9 211.0L357.7 210.9L357.2 209.1L357.2 208.3L356.8 207.3L356.2 203.9L355.8 202.9L355.2 199.5L353.8 194.1L353.8 193.3L353.4 192.3L352.8 188.9L352.4 187.9L351.8 184.5L350.4 179.1L350.4 178.3L350.0 177.3L349.4 173.9L349.0 172.9L348.4 169.5L347.0 164.1L347.0 163.3L346.6 162.3L346.0 158.9L345.6 157.9L345.0 154.5L343.6 149.1L343.6 148.3L342.6 144.7L342.6 143.9L342.2 142.9L341.6 139.5L341.2 138.5L340.6 135.1L339.2 129.7L339.2 128.9L338.8 127.9L338.2 124.5L337.8 123.5L337.2 120.1L335.8 114.7L335.8 113.9L335.4 112.9L334.8 109.5L334.4 108.5L333.8 105.1L332.4 99.7L332.4 98.9L332.0 97.9ZM561.1 104.6L558.7 104.8L556.3 105.2L552.9 106.4L550.9 107.4L549.3 108.4L546.7 110.5L544.9 112.4L543.5 114.1L541.7 116.9L540.0 120.3L539.3 122.1L538.0 126.5L538.1 126.6L563.1 126.6L585.9 126.6L586.2 126.5L585.0 122.7L584.2 120.7L582.5 117.5L580.8 114.9L579.0 112.7L576.3 110.1L573.3 107.9L569.5 106.0L567.5 105.3L564.7 104.8ZM938.7 104.6L934.9 105.0L931.3 106.0L928.7 107.2L926.3 108.8L924.5 110.2L921.9 112.9L920.5 114.7L918.9 117.3L917.3 120.7L916.1 124.1L915.4 126.5L915.7 126.6L940.3 126.6L963.5 126.6L963.6 126.5L962.6 123.1L961.8 121.1L960.0 117.5L957.4 113.9L956.4 112.7L954.3 110.6L951.7 108.5L950.1 107.5L947.3 106.1L944.9 105.3L942.9 104.9ZM258.1 106.4L255.3 106.6L251.5 107.4L249.3 108.2L247.3 109.2L244.9 110.6L242.7 112.3L241.5 113.4L238.7 116.3L236.9 118.7L235.3 121.3L233.7 124.5L232.4 127.9L231.3 131.9L230.8 134.7L230.4 137.9L230.3 142.7L230.4 145.7L230.8 149.1L231.2 151.3L232.4 155.7L232.8 156.3L233.4 158.3L235.1 161.7L237.0 164.9L238.6 166.9L241.1 169.7L243.7 171.9L246.7 173.9L249.1 175.1L251.3 175.9L253.7 176.5L256.7 176.9L258.9 177.0L261.7 176.8L263.9 176.4L267.3 175.4L269.5 174.4L272.1 172.8L274.5 170.9L275.9 169.6L278.7 166.5L280.9 163.3L281.7 161.9L283.7 157.7L284.7 154.9L285.7 151.1L286.1 148.9L286.6 144.1L286.6 141.3L286.6 139.3L286.2 135.1L285.6 131.7L284.8 128.7L283.4 124.9L281.9 121.9L280.8 119.9L278.5 116.7L277.3 115.3L274.4 112.5L272.7 111.1L269.5 109.1L267.3 108.1L264.1 107.1L261.5 106.6Z"/></svg>
 
-  <!-- Mobile menu drawer -->
-  <div class="nav-mobile-menu" id="navMobileMenu" role="dialog" aria-label="Navigation">
-    <a href="#numbers" class="mobile-link">Numbers</a>
-    <a href="#steps"   class="mobile-link">Our Work</a>
-    <a href="#call"    class="mobile-link">Contact</a>
-    <a href="#call"    class="mobile-link mobile-cta">Get your call</a>
-  </div>
+  <main id="main">
 
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero">
-    <div class="hero-gradient">
-      <img src="images/wallpaper.png 37.png" alt="" class="hero-bg-img">
-    </div>
-    <div class="hero-card">
-      <div class="hero-text">
-        <h1>We Scale Influencer E-Com Brands to <span class="h1-accent" style="white-space:nowrap;">6-Figures Monthly</span></h1>
-        <a href="#call" class="hero-btn">Get your call</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== NUMBERS SECTION ===== -->
-  <section class="numbers" id="numbers">
-    <div class="numbers-card">
-      <h2 class="numbers-heading">The <span class="h1-accent">Numbers</span> Don't Lie</h2>
-      <div class="numbers-grid">
-        <div class="number-item">
-          <p class="number-label">Revenue Generated</p>
-          <div class="number-row">
-            <span class="number-value" data-target="789">0</span>
-            <span class="number-suffix">k</span>
-          </div>
-        </div>
-        <div class="number-divider"></div>
-        <div class="number-item">
-          <p class="number-label">Clients Served</p>
-          <div class="number-row">
-            <span class="number-value" data-target="28">0</span>
-          </div>
-        </div>
-        <div class="number-divider"></div>
-        <div class="number-item">
-          <p class="number-label">Total Ad Spend</p>
-          <div class="number-row">
-            <span class="number-value" data-target="427">0</span>
-            <span class="number-suffix">k</span>
-          </div>
-        </div>
-        <div class="number-divider"></div>
-        <div class="number-item">
-          <p class="number-label">Average ROAS</p>
-          <div class="number-row">
-            <span class="number-value" data-target="3">0</span>
-            <span class="number-suffix">X</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SERVICES / STEPS SECTION ===== -->
-  <section id="steps">
-    <div class="steps-header">
-      <div class="steps-label">How it works</div>
-      <h2>Our 3-Step <span class="h1-accent">Roadmap</span></h2>
-    </div>
-    <div class="steps-list">
-
-      <!-- STEP 1 -->
-      <div class="step-row from-left">
-        <div class="step-visual">
-          <div class="step-number-bg">01</div>
-          <div class="step-img-wrap">
-            <video src="videos/video 11.mp4" autoplay muted loop playsinline></video>
-          </div>
-        </div>
-        <div class="step-content">
-          <div class="step-index"><span class="step-dot"></span><span class="step-num-label">Step one</span></div>
-          <h3 class="step-title">Clear Strategy Plan</h3>
-          <div class="step-line"></div>
-          <p class="step-desc">We build a clear advertising strategy based on your product, audience, and market data. Every campaign is designed to target the right customers and drive consistent growth.</p>
-        </div>
-      </div>
-
-      <div class="step-connector">
-        <svg viewBox="0 0 1020 90" preserveAspectRatio="none">
-          <path class="conn-path" d="M 700,5 C 640,45 480,50 340,82"/>
-          <circle fill="#c4ed0d" opacity="0.55" r="5" cx="0" cy="0"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 700,5 C 640,45 480,50 340,82"/></circle>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <svg class="film-ribbon ribbon-tall" viewBox="0 0 390 380" data-width="56" aria-hidden="true">
+        <path class="ribbon-base" d="M150 -300L150 -70C150 62 195 104 272 101C380 96 380 168 300 188C230 205 160 184 90 203C10 228 10 284 120 281C205 278 250 320 250 440L250 800"/>
+      </svg>
+      <h1 class="hero-word" id="heroWord">
+        <svg class="film-ribbon ribbon-wide" viewBox="6.5 21 992 192.7" data-width="66" aria-hidden="true">
+          <path class="ribbon-base" d="M250 -900L250 -400C250 -95 480 -33 740 -46C955 -57 1005 22 880 68C700 134 300 100 130 163C5 212 55 292 240 282C520 270 760 330 760 620L760 1100"/>
         </svg>
+        <img src="images/logo-word.svg" alt="Flowence Media">
+      </h1>
+    </section>
+
+    <!-- ===== MEDIA =====
+         The video plays inside the letters. data-clips = desktop file, data-clips-small = lighter file for phones.
+         You can list several files with commas; they play one after another. -->
+    <section class="media" id="media">
+      <div class="film-bar"></div>
+      <h2 class="sr-only">Media</h2>
+      <div class="media-screen" id="mediaScreen" data-clips="videos/media.mp4" data-clips-small="videos/media-small.mp4">
+        <video poster="images/media-poster.webp" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
       </div>
+      <div class="film-bar"></div>
+    </section>
 
-      <!-- STEP 2 -->
-      <div class="step-row from-right flip">
-        <div class="step-visual">
-          <div class="step-number-bg">02</div>
-          <div class="step-img-wrap">
-            <video src="videos/video 14.mp4" autoplay muted loop playsinline></video>
-          </div>
-        </div>
-        <div class="step-content">
-          <div class="step-index"><span class="step-dot"></span><span class="step-num-label">Step two</span></div>
-          <h3 class="step-title">AI UGC Ads</h3>
-          <div class="step-line"></div>
-          <p class="step-desc">We create AI-powered UGC ads that feel authentic and capture attention instantly. Combined with strong hooks and persuasive copy, our creatives turn viewers into customers.</p>
-          <a href="#call" class="step-cta">Book Your Free Call &rarr;</a>
-        </div>
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+      <div class="services-head">
+        <h2>Our services</h2>
+        <p>One team makes your ads, runs your pages and gets your brand seen.</p>
       </div>
+      <ul class="service-list">
+        <li><h3>Cinematic ads</h3><p>Media production at cinema and TV level, made for advertising.</p></li>
+        <li><h3>Social media, A to Z</h3><p>We run all of your brand pages, from creating the content to publishing it.</p></li>
+        <li><h3>Content strategy</h3><p>A content plan and a publishing plan built together, so every post on your pages has a job.</p></li>
+        <li><h3>Brand reach</h3><p>We sponsor your content to spread it, get it shared and make your brand known. We run sales ads too, when you need them.</p></li>
+      </ul>
+    </section>
 
-      <div class="step-connector">
-        <svg viewBox="0 0 1020 90" preserveAspectRatio="none">
-          <path class="conn-path" d="M 320,5 C 400,50 580,45 680,82"/>
-          <circle fill="#c4ed0d" opacity="0.55" r="5" cx="0" cy="0"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 320,5 C 400,50 580,45 680,82"/></circle>
-        </svg>
-      </div>
-
-      <!-- STEP 3 -->
-      <div class="step-row from-left">
-        <div class="step-visual">
-          <div class="step-number-bg">03</div>
-          <div class="step-img-wrap">
-            <video src="videos/video 12.mp4" autoplay muted loop playsinline></video>
-          </div>
+    <!-- ===== BOOKING (js/form.js sends it to Formspree) ===== -->
+    <section class="booking" id="call">
+      <h2>Work with us</h2>
+      <form class="booking-grid" id="bookingForm" autocomplete="off" novalidate>
+        <div class="booking-fields">
+          <div class="field"><label for="bf-name">Full name</label><input type="text" id="bf-name" autocomplete="off" required></div>
+          <div class="field"><label for="bf-email">Email address</label><input type="email" id="bf-email" autocomplete="off" required></div>
+          <div class="field"><label for="bf-phone">Phone number</label><input type="tel" id="bf-phone" autocomplete="off" required></div>
+          <div class="field"><label for="bf-store">Store name</label><input type="text" id="bf-store" autocomplete="off" required></div>
+          <div class="field"><label for="bf-url">Store website</label><input type="text" inputmode="url" id="bf-url" autocomplete="off" required></div>
         </div>
-        <div class="step-content">
-          <div class="step-index"><span class="step-dot"></span><span class="step-num-label">Step three</span></div>
-          <h3 class="step-title">Achieve up to 3X ROI</h3>
-          <div class="step-line"></div>
-          <p class="step-desc">Through optimized creatives, smart targeting, and constant testing, we focus on maximizing your return on investment and scaling the ads that perform best.</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ===== BOOKING SECTION ===== -->
-  <section class="booking" id="call">
-    <div class="booking-card" style="
-      background:
-        linear-gradient(rgba(26,23,23,0.88), rgba(26,23,23,0.88)),
-        url('images/footer 4.png') center/cover no-repeat;
-    ">
-      <div class="booking-header">
-        <div class="booking-eyebrow">Book Your Free Call</div>
-        <h2 class="booking-title">Ready To <span class="h1-accent">Scale?</span><br>Book Your 15-min Call</h2>
-      </div>
-
-      <div class="booking-grid">
-
-        <!-- LEFT: Form -->
-        <div class="booking-form">
-          <div class="bf-head">
-            <div class="bf-avatar">F</div>
-            <div>
-              <div class="bf-name">Your Agency</div>
-              <div class="bf-role">Shopify Growth Partner</div>
-            </div>
-          </div>
-
-          <div class="bf-meta">
-            <div class="bf-meta-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              <span>15-min Strategy Call</span>
-            </div>
-            <div class="bf-meta-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-              <span>Web conferencing — details sent on confirmation</span>
-            </div>
-          </div>
-
-          <p class="bf-intro">Fill in your details, then pick a date and time on the right.</p>
-
-          <div class="bf-fields">
-            <div class="bf-field">
-              <label for="bf-name">Full Name <span class="req">*</span></label>
-              <input type="text" id="bf-name" placeholder="John Smith">
-            </div>
-            <div class="bf-field">
-              <label for="bf-email">Email Address <span class="req">*</span></label>
-              <input type="email" id="bf-email" placeholder="you@example.com">
-            </div>
-            <div class="bf-field">
-              <label for="bf-phone">Phone Number <span class="req">*</span></label>
-              <input type="tel" id="bf-phone" placeholder="+1 234 567 8900">
-            </div>
-            <div class="bf-field">
-              <label for="bf-store">Store Name <span class="req">*</span></label>
-              <input type="text" id="bf-store" placeholder="My Shopify Store">
-            </div>
-            <div class="bf-field">
-              <label for="bf-url">Store Website <span class="req">*</span></label>
-              <input type="url" id="bf-url" placeholder="https://mystore.com">
-            </div>
-          </div>
-        </div>
-
-        <!-- RIGHT: Calendar -->
-        <div class="booking-cal">
+        <div class="calendar">
           <div class="cal-header">
-            <button class="cal-nav" id="calPrev">&#8249;</button>
-            <div class="cal-month" id="calMonthLabel"></div>
-            <button class="cal-nav" id="calNext">&#8250;</button>
+            <button type="button" id="calPrev" aria-label="Previous month"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button>
+            <p id="calMonth" aria-live="polite"></p>
+            <button type="button" id="calNext" aria-label="Next month"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
           </div>
-          <div class="cal-days-header">
-            <span>SUN</span><span>MON</span><span>TUE</span>
-            <span>WED</span><span>THU</span><span>FRI</span><span>SAT</span>
-          </div>
+          <div class="cal-week" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
           <div class="cal-grid" id="calGrid"></div>
-          <div class="cal-times" id="calTimes" style="display:none">
-            <div class="cal-times-label" id="calTimesLabel">Available times</div>
+          <div class="cal-times" id="calTimes" hidden>
+            <p id="calTimesLabel"></p>
             <div class="cal-slots" id="calSlots"></div>
           </div>
-          <button class="cal-confirm" id="calConfirm" style="display:none">Confirm Booking &#8594;</button>
+          <button type="submit" class="btn btn-wide" id="calConfirm">Confirm booking</button>
+          <p class="form-status" id="formStatus" role="status"></p>
         </div>
+      </form>
+    </section>
 
-      </div>
-    </div>
-  </section>
+  </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <div class="footer-divider"></div>
-    <div class="footer-inner">
-
-      <div class="footer-left">
-        <img src="images/no bg.png" alt="Agency Name" class="footer-logo">
-      </div>
-
-      <div class="footer-right">
-        <div class="footer-top-right">
-          <div class="footer-social">
-            <a href="https://facebook.com" target="_blank" aria-label="Facebook">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-            </a>
-            <a href="https://instagram.com" target="_blank" aria-label="Instagram">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-bottom-right">
-          <div class="footer-email">
-            <a href="/cdn-cgi/l/email-protection#9cf5f2faf3dcfaf0f3ebf9f2fff9b1f1f9f8f5fdb2fff3f1"><span class="__cf_email__" data-cfemail="d1b8bfb7be91b7bdbea6b4bfb2b4fcbcb4b5b8b0ffb2bebc">[email&#160;protected]</span></a>
-          </div>
-          <div class="footer-legal">
-            <a href="terms.html">Terms &amp; Conditions</a>
-            <span class="footer-sep">·</span>
-            <a href="privacy.html">Privacy Policy</a>
-          </div>
-          <span class="footer-copy">© 2026 Flowence Media. All rights reserved.</span>
+    <div class="footer-grid">
+      <nav class="footer-col" aria-label="Explore">
+        <h2>Explore</h2>
+        <a href="#media">Media</a>
+        <a href="#services">Services</a>
+        <a href="#call">Work with us</a>
+      </nav>
+      <div class="footer-col">
+        <h2>Follow</h2>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/profile.php?id=61577262717385" target="_blank" rel="noopener" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://www.instagram.com/flowencemedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.5 6.5h.01" stroke-linecap="round"/></svg></a>
+          <a href="https://vimeo.com/user267292593" target="_blank" rel="noopener" aria-label="Vimeo"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.977 6.417c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881l-1.918-7.114c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.881 1.132L0 7.197a315.06 315.06 0 0 0 3.501-3.128C5.08 2.701 6.266 1.984 7.055 1.91c1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.507.539 2.45 1.131 3.674 1.776 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.868 3.434-5.757 6.762-5.637 2.473.06 3.628 1.664 3.493 4.797z"/></svg></a>
         </div>
       </div>
-
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <a href="mailto:info@flowence-media.com">info@flowence-media.com</a>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>© Flowence Media. All rights reserved.</p>
+      <p class="footer-legal"><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy Policy</a></p>
     </div>
   </footer>
 
   <!-- ===== SCRIPTS ===== -->
-  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-  document.addEventListener('DOMContentLoaded', function() {
-
-    /* =============================================
-       NAVBAR SCROLL ANIMATION
-    ============================================= */
-    var navbar   = document.getElementById('navbar');
-    var siteLogo = document.getElementById('siteLogo');
-
-    window.addEventListener('scroll', function() {
-      if (window.scrollY > 60) {
-        navbar.classList.add('scrolled');
-        if (siteLogo) siteLogo.classList.add('hidden');
-      } else {
-        navbar.classList.remove('scrolled');
-        if (siteLogo) siteLogo.classList.remove('hidden');
-      }
-    });
-
-    /* =============================================
-       HAMBURGER / MOBILE MENU
-    ============================================= */
-    var hamburger  = document.getElementById('navHamburger');
-    var mobileMenu = document.getElementById('navMobileMenu');
-
-    function closeMenu() {
-      mobileMenu.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-    }
-
-    if (hamburger && mobileMenu) {
-      hamburger.addEventListener('click', function() {
-        var isOpen = mobileMenu.classList.toggle('open');
-        hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-      });
-
-      /* Close when any mobile menu link is tapped */
-      mobileMenu.querySelectorAll('a').forEach(function(link) {
-        link.addEventListener('click', closeMenu);
-      });
-
-      /* Close on outside tap */
-      document.addEventListener('click', function(e) {
-        if (!navbar.contains(e.target) && !mobileMenu.contains(e.target)) {
-          closeMenu();
-        }
-      });
-    }
-
-    /* =============================================
-       COUNT UP ANIMATION
-    ============================================= */
-    var counters = document.querySelectorAll('.number-value');
-    var countObserver = new IntersectionObserver(function(entries) {
-      entries.forEach(function(entry) {
-        if (!entry.isIntersecting) return;
-        var el = entry.target;
-        var target = parseInt(el.getAttribute('data-target'));
-        var duration = 2000;
-        var startTime = performance.now();
-        function update(currentTime) {
-          var elapsed = currentTime - startTime;
-          var progress = Math.min(elapsed / duration, 1);
-          var eased = 1 - Math.pow(1 - progress, 3);
-          el.textContent = Math.floor(eased * target);
-          if (progress < 1) requestAnimationFrame(update);
-          else el.textContent = target;
-        }
-        requestAnimationFrame(update);
-        countObserver.unobserve(el);
-      });
-    }, { threshold: 0.3 });
-    counters.forEach(function(el) { countObserver.observe(el); });
-
-    /* =============================================
-       STEP ROW SCROLL ANIMATION
-    ============================================= */
-    var stepObs = new IntersectionObserver(function(entries) {
-      entries.forEach(function(e) {
-        if (e.isIntersecting) setTimeout(function() { e.target.classList.add('visible'); }, 100);
-      });
-    }, { threshold: 0.18 });
-    document.querySelectorAll('.step-row').forEach(function(r) { stepObs.observe(r); });
-
-    /* =============================================
-       CALENDAR + FORM VALIDATION + FORMSPREE
-    ============================================= */
-    (function() {
-      var SLOTS = ['9:00am','10:00am','11:00am','1:00pm','2:00pm','3:00pm','4:00pm','5:00pm'];
-      var cur = new Date(), selDay = null, selSlot = null;
-      var ml   = document.getElementById('calMonthLabel');
-      var grid = document.getElementById('calGrid');
-      var tEl  = document.getElementById('calTimes');
-      var tLbl = document.getElementById('calTimesLabel');
-      var sEl  = document.getElementById('calSlots');
-      var conf = document.getElementById('calConfirm');
-      var MO   = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-      var DA   = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-
-      if (!ml || !grid) return;
-
-      function build() {
-        var y = cur.getFullYear(), m = cur.getMonth();
-        ml.textContent = MO[m] + ' ' + y;
-        grid.innerHTML = '';
-        var today = new Date();
-        var fd  = new Date(y, m, 1).getDay();
-        var dim = new Date(y, m+1, 0).getDate();
-        var i, d, e, c, cd;
-        for (i = 0; i < fd; i++) {
-          e = document.createElement('div');
-          e.className = 'cal-day empty';
-          grid.appendChild(e);
-        }
-        for (d = 1; d <= dim; d++) {
-          c = document.createElement('div');
-          c.className = 'cal-day';
-          c.textContent = d;
-          cd = new Date(y, m, d);
-          if (cd.toDateString() === today.toDateString()) c.classList.add('today');
-          if (cd < new Date(today.getFullYear(), today.getMonth(), today.getDate()) || cd.getDay() === 0) {
-            c.classList.add('past');
-          } else {
-            (function(cc, dd, mm, yy) {
-              cc.addEventListener('click', function() { selectDay(cc, dd, mm, yy); });
-            })(c, d, m, y);
-          }
-          if (selDay && selDay.d === d && selDay.m === m && selDay.y === y) c.classList.add('selected');
-          grid.appendChild(c);
-        }
-      }
-
-      function selectDay(c, d, m, y) {
-        selDay = { d: d, m: m, y: y };
-        selSlot = null;
-        conf.style.display = 'none';
-        document.querySelectorAll('.cal-day').forEach(function(x) { x.classList.remove('selected'); });
-        c.classList.add('selected');
-        tLbl.textContent = DA[new Date(y, m, d).getDay()] + ' ' + d + ' — pick a time';
-        sEl.innerHTML = '';
-        SLOTS.forEach(function(t) {
-          var b = document.createElement('button');
-          b.className = 'cal-slot';
-          b.textContent = t;
-          b.addEventListener('click', function() {
-            selSlot = t;
-            document.querySelectorAll('.cal-slot').forEach(function(x) { x.classList.remove('selected'); });
-            b.classList.add('selected');
-            conf.style.display = 'block';
-          });
-          sEl.appendChild(b);
-        });
-        tEl.style.display = 'block';
-      }
-
-      document.getElementById('calPrev').addEventListener('click', function() { cur.setMonth(cur.getMonth()-1); build(); });
-      document.getElementById('calNext').addEventListener('click', function() { cur.setMonth(cur.getMonth()+1); build(); });
-
-      conf.addEventListener('click', async function() {
-        if (!selDay || !selSlot) return;
-
-        var fieldIds = ['bf-name', 'bf-email', 'bf-phone', 'bf-store', 'bf-url'];
-        var valid = true;
-        fieldIds.forEach(function(id) {
-          var el = document.getElementById(id);
-          el.classList.remove('input-error');
-          if (!el.value.trim()) { el.classList.add('input-error'); valid = false; }
-        });
-
-        var emailEl = document.getElementById('bf-email');
-        if (emailEl.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim())) {
-          emailEl.classList.add('input-error'); valid = false;
-        }
-
-        if (!valid) {
-          var firstErr = document.querySelector('.input-error');
-          if (firstErr) firstErr.focus();
-          return;
-        }
-
-        var bookingDate = MO[selDay.m] + ' ' + selDay.d + ', ' + selDay.y;
-        var payload = {
-          name:     document.getElementById('bf-name').value.trim(),
-          email:    document.getElementById('bf-email').value.trim(),
-          phone:    document.getElementById('bf-phone').value.trim(),
-          store:    document.getElementById('bf-store').value.trim(),
-          website:  document.getElementById('bf-url').value.trim(),
-          date:     bookingDate,
-          time:     selSlot,
-          _subject: 'New Strategy Call Booking — ' + document.getElementById('bf-name').value.trim(),
-          _replyto: document.getElementById('bf-email').value.trim()
-        };
-
-        conf.textContent = 'Sending…';
-        conf.disabled = true;
-
-        try {
-          var res = await fetch('https://formspree.io/f/xvzwgdnn', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-          if (res.ok) {
-            conf.textContent = '✓ Booking Confirmed!';
-            conf.style.background = 'linear-gradient(135deg, #1a9e5c, #22c97a)';
-            conf.style.color = '#fff';
-            setTimeout(function() {
-              alert('✅ Booking confirmed!\n\nName: ' + payload.name + '\nDate: ' + bookingDate + ' at ' + selSlot + '\n\nWe\'ll be in touch shortly at ' + payload.email);
-              conf.textContent = 'Confirm Booking →';
-              conf.style.background = '';
-              conf.style.color = '';
-              conf.disabled = false;
-            }, 1200);
-          } else {
-            throw new Error('Server error');
-          }
-        } catch(err) {
-          conf.textContent = 'Confirm Booking →';
-          conf.disabled = false;
-          alert('Something went wrong. Please email us directly at info@flowence-media.com');
-        }
-      });
-
-      /* Remove red border when user starts typing */
-      ['bf-name','bf-email','bf-phone','bf-store','bf-url'].forEach(function(id) {
-        var el = document.getElementById(id);
-        if (el) el.addEventListener('input', function() { el.classList.remove('input-error'); });
-      });
-
-      build();
-    })();
-
-  }); // END DOMContentLoaded
-  </script>
-
+  <script src="js/navbar.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
