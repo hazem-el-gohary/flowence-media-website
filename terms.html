@@ -23,22 +23,44 @@
   <meta property="og:image" content="https://flowence-media.com/images/og-cover.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
+  <!-- ===== Schema.org ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Flowence Media",
+        "item": "https://flowence-media.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms & Conditions",
+        "item": "https://flowence-media.com/terms.html"
+      }
+    ]
+  }
+  </script>
+
   <!-- ===== Fonts ===== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
 
   <!-- ===== Styles ===== -->
-  <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/reset.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/responsive.css?v=3">
 </head>
 <body class="legal" id="top">
 
   <!-- ===== HEADER ===== -->
   <header class="header is-docked" id="header">
     <a class="header-mark" id="markSlot" href="index.html" aria-label="Flowence Media, home"><img src="images/logo-word.svg" alt="" width="150" height="29"></a>
-    <a class="header-link header-cta" href="index.html#call">Work with us</a>
+    <a class="header-link header-cta" href="work-with-us.html">Work with us</a>
   </header>
 
   <main id="main">
@@ -151,8 +173,8 @@
       <nav class="footer-col" aria-label="Explore">
         <h2>Explore</h2>
         <a href="index.html#media">Media</a>
-        <a href="index.html#services">Services</a>
-        <a href="index.html#call">Work with us</a>
+        <a href="services.html">Our services</a>
+        <a href="work-with-us.html">Work with us</a>
       </nav>
       <div class="footer-col">
         <h2>Follow</h2>
@@ -174,7 +196,7 @@
   </footer>
 
   <!-- ===== SCRIPTS ===== -->
-  <script src="js/navbar.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/navbar.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>

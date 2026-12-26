@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- ===== SEO ===== -->
-  <title>Flowence Media — Scale Influencer E-Com Brands to 6-Figures</title>
-  <meta name="description" content="Flowence Media scales influencer e-commerce brands with cinema and TV level ads, full social media management, content strategy and brand reach campaigns.">
+  <title>Flowence Media — Cinematic Ads, Social Media &amp; Brand Reach</title>
+  <meta name="description" content="Flowence Media makes cinema and TV level ads, runs your social media from A to Z, builds your content strategy and grows the reach of your brand.">
   <meta name="author" content="Flowence Media">
   <meta name="theme-color" content="#e6e7e8">
   <link rel="canonical" href="https://flowence-media.com/">
@@ -17,28 +17,53 @@
   <!-- ===== Social sharing ===== -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Flowence Media">
-  <meta property="og:title" content="Flowence Media — Scale Influencer E-Com Brands to 6-Figures">
-  <meta property="og:description" content="Flowence Media scales influencer e-commerce brands with cinema and TV level ads, full social media management, content strategy and brand reach campaigns.">
+  <meta property="og:title" content="Flowence Media — Cinematic Ads, Social Media &amp; Brand Reach">
+  <meta property="og:description" content="Flowence Media makes cinema and TV level ads, runs your social media from A to Z, builds your content strategy and grows the reach of your brand.">
   <meta property="og:url" content="https://flowence-media.com/">
   <meta property="og:image" content="https://flowence-media.com/images/og-cover.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- ===== Schema.org ===== -->
   <script type="application/ld+json">
-  [{
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Flowence Media",
-    "url": "https://flowence-media.com",
-    "logo": "https://flowence-media.com/images/logo-square.png",
-    "sameAs": ["https://www.facebook.com/profile.php?id=61577262717385", "https://www.instagram.com/flowencemedia/", "https://vimeo.com/user267292593"],
-    "contactPoint": { "@type": "ContactPoint", "email": "info@flowence-media.com", "contactType": "customer support" }
-  }, {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Flowence Media",
-    "url": "https://flowence-media.com"
-  }]
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://flowence-media.com/#organization",
+      "name": "Flowence Media",
+      "alternateName": [
+        "Flowence",
+        "FlowenceMedia"
+      ],
+      "url": "https://flowence-media.com/",
+      "logo": "https://flowence-media.com/images/logo-square.png",
+      "description": "Advertising agency for cinematic ads, social media management, content strategy and brand reach.",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61577262717385",
+        "https://www.instagram.com/flowencemedia/",
+        "https://vimeo.com/user267292593"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "info@flowence-media.com",
+        "contactType": "customer support"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Flowence Media",
+      "alternateName": [
+        "Flowence",
+        "FlowenceMedia",
+        "flowence-media.com"
+      ],
+      "url": "https://flowence-media.com/",
+      "publisher": {
+        "@id": "https://flowence-media.com/#organization"
+      }
+    }
+  ]
   </script>
 
   <!-- ===== Fonts ===== -->
@@ -47,9 +72,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
 
   <!-- ===== Styles ===== -->
-  <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/reset.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/responsive.css?v=3">
 </head>
 <body class="home" id="top">
 
@@ -112,8 +137,9 @@
           <div class="field"><label for="bf-name">Full name</label><input type="text" id="bf-name" autocomplete="off" required></div>
           <div class="field"><label for="bf-email">Email address</label><input type="email" id="bf-email" autocomplete="off" required></div>
           <div class="field"><label for="bf-phone">Phone number</label><input type="tel" id="bf-phone" autocomplete="off" required></div>
-          <div class="field"><label for="bf-store">Store name</label><input type="text" id="bf-store" autocomplete="off" required></div>
-          <div class="field"><label for="bf-url">Store website</label><input type="text" inputmode="url" id="bf-url" autocomplete="off" required></div>
+          <div class="field"><label for="bf-brand">Brand name</label><input type="text" id="bf-brand" autocomplete="off" required></div>
+          <div class="field"><label for="bf-url">Brand website</label><input type="text" inputmode="url" id="bf-url" autocomplete="off"></div>
+          <div class="field"><label for="bf-social">Brand social link (Facebook - Instagram)</label><input type="text" inputmode="url" id="bf-social" autocomplete="off"></div>
         </div>
         <div class="calendar">
           <div class="cal-header">
@@ -141,8 +167,8 @@
       <nav class="footer-col" aria-label="Explore">
         <h2>Explore</h2>
         <a href="#media">Media</a>
-        <a href="#services">Services</a>
-        <a href="#call">Work with us</a>
+        <a href="services.html">Our services</a>
+        <a href="work-with-us.html">Work with us</a>
       </nav>
       <div class="footer-col">
         <h2>Follow</h2>
@@ -164,8 +190,8 @@
   </footer>
 
   <!-- ===== SCRIPTS ===== -->
-  <script src="js/navbar.js"></script>
-  <script src="js/form.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/navbar.js?v=3"></script>
+  <script src="js/form.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>

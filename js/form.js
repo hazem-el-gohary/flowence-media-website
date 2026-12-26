@@ -86,8 +86,8 @@
     'bf-name': 'Enter your name',
     'bf-email': 'Enter an email like you@example.com',
     'bf-phone': 'Enter your phone number',
-    'bf-store': 'Enter your store name',
-    'bf-url': 'Enter your store address'
+    'bf-brand': 'Enter your brand name',
+    'bf-url': 'Enter your website or a social link'
   };
   function setError(input, text) {
     var box = input.parentNode, note = box.querySelector('.field-error');
@@ -106,12 +106,14 @@
   Object.keys(RULES).forEach(function (id) {
     $(id).addEventListener('input', function () { setError($(id), ''); });
   });
+  $('bf-social').addEventListener('input', function () { setError($('bf-url'), ''); });
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var firstBad = null;
     Object.keys(RULES).forEach(function (id) {
       var input = $(id), value = input.value.trim();
+      if (id === 'bf-url') value = value || $('bf-social').value.trim();      // one of the two links is enough
       var ok = value && (id !== 'bf-email' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value));
       setError(input, ok ? '' : RULES[id]);
       if (!ok && !firstBad) firstBad = input;
@@ -134,8 +136,9 @@
         name: name,
         email: email,
         phone: $('bf-phone').value.trim(),
-        store: $('bf-store').value.trim(),
+        brand: $('bf-brand').value.trim(),
         website: $('bf-url').value.trim(),
+        social: $('bf-social').value.trim(),
         date: date,
         time: time,
         timezone: zone,
@@ -154,8 +157,8 @@
       say('That did not send. Please try again, or ', true);
       var link = document.createElement('a');
       link.href = 'mailto:info@flowence-media.com?subject=' + encodeURIComponent('Strategy call booking — ' + name) + '&body=' + encodeURIComponent(
-        ['Name: ' + name, 'Email: ' + email, 'Phone: ' + $('bf-phone').value.trim(), 'Store: ' + $('bf-store').value.trim(),
-          'Website: ' + $('bf-url').value.trim(), 'Date: ' + date, 'Time: ' + time + ' (' + zone + ')'].join('\n'));
+        ['Name: ' + name, 'Email: ' + email, 'Phone: ' + $('bf-phone').value.trim(), 'Brand: ' + $('bf-brand').value.trim(),
+          'Website: ' + $('bf-url').value.trim(), 'Social: ' + $('bf-social').value.trim(), 'Date: ' + date, 'Time: ' + time + ' (' + zone + ')'].join('\n'));
       link.textContent = 'send it by email instead';
       link.style.textDecoration = 'underline';
       $('formStatus').appendChild(link);
